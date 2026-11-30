@@ -1,0 +1,23 @@
+ENTREGA — ATIVIDADE AVALIATIVA: PREVISÃO DO TEMPO
+
+Aplicativo: Clima Agora
+Tecnologia: Flutter / Dart
+APIs: Open-Meteo Geocoding e Forecast
+
+STATUS DA PUBLICAÇÃO:
+Este pacote ainda não foi publicado no GitHub. Após criar ou selecionar um repositório público, envie os arquivos desta pasta e informe o link no AVA.
+
+CONTEÚDO DESTE PACOTE:
+- Código-fonte Dart separado em models, services e screens.
+- Configuração pubspec.yaml e análise estática.
+- Teste dos modelos de previsão.
+- Script PowerShell para criar a estrutura Flutter Android/Web.
+- Seis capturas reais do aplicativo/fluxos de pesquisa.
+- README com descrição, APIs, arquitetura, capturas e instruções.
+
+ANTES DE ENTREGAR:
+- Execute o projeto e confira se abre sem erros no seu ambiente Flutter.
+- Execute flutter analyze e flutter test.
+- Publique o conteúdo em um repositório GitHub com visibilidade Public.
+- Confira se o README exibe as imagens e se o link abre sem login.
+- Envie o link público do repositório no AVA.

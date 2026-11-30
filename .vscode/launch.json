@@ -1,0 +1,28 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Entrega_Clima_Agora",
+            "cwd": "Entrega_Clima_Agora",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "Entrega_Clima_Agora (profile mode)",
+            "cwd": "Entrega_Clima_Agora",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "profile"
+        },
+        {
+            "name": "Entrega_Clima_Agora (release mode)",
+            "cwd": "Entrega_Clima_Agora",
+            "request": "launch",
+            "type": "dart",
+            "flutterMode": "release"
+        }
+    ]
+}
